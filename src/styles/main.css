@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'OpenSans-Bold';
+  src: url('../assets/fonts/OpenSans-Bold.woff2') format('woff2');
+}
+
+body {
+  background-color: #f0f0f0;
+  font-family: 'MyFont', sans-serif;
+}
